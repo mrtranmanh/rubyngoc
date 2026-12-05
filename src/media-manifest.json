@@ -2279,6 +2279,36 @@
       "height": 2560,
       "thumbnailWidth": 294,
       "thumbnailHeight": 720
+    },
+    {
+      "src": "./src/media/2026/11/24/Oc-Luong-Dinh-Cua.jpg",
+      "thumbnail": "./src/media-thumbs/2026/11/24/Oc-Luong-Dinh-Cua.webp",
+      "fileName": "Oc-Luong-Dinh-Cua.jpg",
+      "type": "image",
+      "title": "Ốc Lương Đình Của",
+      "year": "2026",
+      "month": "11",
+      "day": "24",
+      "dateLabel": "24/11/2026",
+      "width": 2560,
+      "height": 1047,
+      "thumbnailWidth": 720,
+      "thumbnailHeight": 294
+    },
+    {
+      "src": "./src/media/2026/11/28/Ho-Ngoc-Khanh.jpg",
+      "thumbnail": "./src/media-thumbs/2026/11/28/Ho-Ngoc-Khanh.webp",
+      "fileName": "Ho-Ngoc-Khanh.jpg",
+      "type": "image",
+      "title": "Hồ Ngọc Khánh",
+      "year": "2026",
+      "month": "11",
+      "day": "28",
+      "dateLabel": "28/11/2026",
+      "width": 1728,
+      "height": 2304,
+      "thumbnailWidth": 540,
+      "thumbnailHeight": 720
     }
   ]
 }
