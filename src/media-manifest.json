@@ -2309,6 +2309,21 @@
       "height": 2304,
       "thumbnailWidth": 540,
       "thumbnailHeight": 720
+    },
+    {
+      "src": "./src/media/2026/12/05/Mien-hai-san-Luong-Dinh-Cua.jpg",
+      "thumbnail": "./src/media-thumbs/2026/12/05/Mien-hai-san-Luong-Dinh-Cua.webp",
+      "fileName": "Mien-hai-san-Luong-Dinh-Cua.jpg",
+      "type": "image",
+      "title": "Miến hải sản Lương Đình Của",
+      "year": "2026",
+      "month": "12",
+      "day": "05",
+      "dateLabel": "05/12/2026",
+      "width": 2560,
+      "height": 1048,
+      "thumbnailWidth": 720,
+      "thumbnailHeight": 295
     }
   ]
 }
