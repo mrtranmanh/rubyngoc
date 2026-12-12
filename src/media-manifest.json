@@ -2324,6 +2324,66 @@
       "height": 1048,
       "thumbnailWidth": 720,
       "thumbnailHeight": 295
+    },
+    {
+      "src": "./src/media/2026/12/08/bun-oc-tai-nha.jpg",
+      "thumbnail": "./src/media-thumbs/2026/12/08/bun-oc-tai-nha.webp",
+      "fileName": "bun-oc-tai-nha.jpg",
+      "type": "image",
+      "title": "Bún ốc tại nhà",
+      "year": "2026",
+      "month": "12",
+      "day": "08",
+      "dateLabel": "08/12/2026",
+      "width": 1048,
+      "height": 2560,
+      "thumbnailWidth": 295,
+      "thumbnailHeight": 720
+    },
+    {
+      "src": "./src/media/2026/12/08/Phong-sinh-ho-Dong-Da.jpg",
+      "thumbnail": "./src/media-thumbs/2026/12/08/Phong-sinh-ho-Dong-Da.webp",
+      "fileName": "Phong-sinh-ho-Dong-Da.jpg",
+      "type": "image",
+      "title": "Phòng sinh Hồ Đống Đa",
+      "year": "2026",
+      "month": "12",
+      "day": "08",
+      "dateLabel": "08/12/2026",
+      "width": 1048,
+      "height": 2560,
+      "thumbnailWidth": 295,
+      "thumbnailHeight": 720
+    },
+    {
+      "src": "./src/media/2026/12/09/an-tai-nha.jpg",
+      "thumbnail": "./src/media-thumbs/2026/12/09/an-tai-nha.webp",
+      "fileName": "an-tai-nha.jpg",
+      "type": "image",
+      "title": "Ăn tại nhà",
+      "year": "2026",
+      "month": "12",
+      "day": "09",
+      "dateLabel": "09/12/2026",
+      "width": 2560,
+      "height": 1048,
+      "thumbnailWidth": 720,
+      "thumbnailHeight": 295
+    },
+    {
+      "src": "./src/media/2026/12/11/che-dau-do-tai-nha.jpg",
+      "thumbnail": "./src/media-thumbs/2026/12/11/che-dau-do-tai-nha.webp",
+      "fileName": "che-dau-do-tai-nha.jpg",
+      "type": "image",
+      "title": "Chè dâu Đỗ tại nhà",
+      "year": "2026",
+      "month": "12",
+      "day": "11",
+      "dateLabel": "11/12/2026",
+      "width": 2560,
+      "height": 1048,
+      "thumbnailWidth": 720,
+      "thumbnailHeight": 295
     }
   ]
 }
