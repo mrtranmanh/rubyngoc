@@ -20,6 +20,16 @@
         "./src/media/2025/12/25/a5d7e1071a049b5ac215.jpg",
         "./src/media/2025/12/01/e5c897946d97ecc9b586.jpg"
       ]
+    },
+    {
+      "year": "2026",
+      "photos": [
+        "./src/media/2026/01/02/33132681434273575902.jpg",
+        "./src/media/2026/05/10/40699289592655362.jpg",
+        "./src/media/2026/09/25/trung-thu-ho-nam-dong.jpg",
+        "./src/media/2026/10/25/nha-hat-Ho-Guom.jpg",
+        "./src/media/2026/11/28/Ho-Ngoc-Khanh.jpg"
+      ]
     }
   ]
 }
